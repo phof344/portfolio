@@ -109,6 +109,7 @@ export const projects: ProjectItem[] = [
         caption: 'Detection result (mockup)',
       },
     ],
+    liveUrl: 'https://itapon.vercel.app',
     repoUrl: 'https://github.com/phof344/itapon',
   },
 ];
